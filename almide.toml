@@ -3,5 +3,4 @@ name = "svg"
 version = "0.2.0"
 
 [permissions.test]
-allow = ["Proc"]
-proc = []
+allow = []
