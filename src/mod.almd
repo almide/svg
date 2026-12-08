@@ -35,6 +35,8 @@ fn SafeSvg.media_type(self) -> String = "image/svg+xml"
 
 fn SafeSvg.to_text(self) -> String = to_string(self)
 
+fn SafeSvg.to_bytes(self) -> Bytes = bytes.from_string(to_string(self))
+
 /// The markup inside s, as-is.
 fn to_string(s: SafeSvg) -> String = match s {
   SafeSvg(m) => m
